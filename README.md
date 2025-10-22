@@ -1,0 +1,1 @@
+To run the program ``npm run start``

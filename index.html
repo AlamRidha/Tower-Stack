@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Tower Stack - Stacking Game</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="author" content="billsedison" />
+    <meta
+      name="description"
+      content="Tower Stack Game - Build the highest tower"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="game"></div>
+
+      <!-- UI Elements -->
+      <div id="ui-overlay">
+        <div id="score-container">
+          <div id="score-label">SCORE</div>
+          <div id="score">0</div>
+        </div>
+
+        <div id="instructions" class="instruction-pulse">
+          <div class="instruction-icon">🎯</div>
+          <span>Click or press SPACE to place block</span>
+        </div>
+
+        <div class="game-ready">
+          <div class="title-container">
+            <h1 class="game-title">TOWER STACK</h1>
+            <p class="game-subtitle">Build the highest tower</p>
+          </div>
+          <button id="start-button" class="start-btn">
+            <span class="btn-text">START GAME</span>
+            <div class="btn-glow"></div>
+          </button>
+        </div>
+
+        <div class="game-over">
+          <div class="game-over-content">
+            <h2>GAME OVER</h2>
+            <div class="final-score">
+              Your Score: <span id="final-score">0</span>
+            </div>
+            <p class="game-over-message">Great job! Ready for another round?</p>
+            <button id="restart-button" class="restart-btn">PLAY AGAIN</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Audio -->
+      <!-- <audio id="music" src="sound/bensound-dreams.mp3" preload="auto" loop></audio> -->
+    </div>
+
+    <script src="build/bundle.js"></script>
+  </body>
+</html>
